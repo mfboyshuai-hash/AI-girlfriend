@@ -1,0 +1,15 @@
+# === Python ===
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# === 密钥与本地配置（绝不能上传） ===
+.env
+
+# === 用户数据（聊天记忆、情绪状态、使用记录） ===
+data/
+*.db
+memory.json
+profile.json
+usage.json
